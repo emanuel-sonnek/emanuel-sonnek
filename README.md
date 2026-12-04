@@ -1,17 +1,16 @@
-## 👋 Hi there, I´m Emanuel Sonnek
+# 👋 Hi there, I'm Emanuel Sonnek
 
-Welcome to my GitHub profile! Here's a bit about me:
+Welcome to my GitHub profile!
 
-### 🌟 About me
+## 🌟 About me
 
-- 🛠️ Software Enthusiast: I enjoy coding and solving challenges across various domains.
-- 🌍 Passionate Learner: Constantly exploring new technologies, frameworks, and methodologies.
+- 🛠️ **Software enthusiast** – I enjoy coding and solving challenges across various domains.
+- 🌍 **Passionate learner** – always exploring new technologies, frameworks and methodologies.
 
-### 💻 Tech Stack
+## 💻 Tech stack
 
-Here are some technologies I work with:
-
-- Languages: Go, Typescript, C#, etc.
-- Frameworks: Angular, Gorm, Gin, jwt, grpc, zap etc.
-- Tools: Git, VS Code, etc.
-- Databases: Sqlite
+- **Languages:** Go, TypeScript, C#
+- **Frameworks & libraries:** Angular, Gin, GORM, gRPC, JWT, zap
+- **Databases:** SQLite
+- **Tools:** Git, GitHub, VS Code, Podman, Terminal
+- **Game dev:** Godot (2D)
